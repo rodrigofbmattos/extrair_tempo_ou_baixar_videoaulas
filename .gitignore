@@ -1,0 +1,18 @@
+# Credenciais (nunca enviar ao GitHub)
+.env
+.env.*
+!.env.*.exemplo
+
+# Saídas dos scripts (inclui cópias como "downloads - Copia")
+downloads*/
+videos_baixados/
+*.csv
+*.mp4
+*.ts
+*.part
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
