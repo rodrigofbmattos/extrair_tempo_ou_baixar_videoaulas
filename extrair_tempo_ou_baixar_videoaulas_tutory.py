@@ -86,7 +86,7 @@ CABECALHOS_MIDIA = {
 }
 
 # Quantos segmentos de um vídeo são baixados ao mesmo tempo (pode ser trocado com --conexoes)
-CONEXOES_PADRAO = 30
+CONEXOES_PADRAO = 15
 CONEXOES_MAXIMO = 32
 
 # Seletores usados no script (centralizados para facilitar manutenção)
